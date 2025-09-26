@@ -1,4 +1,4 @@
-# 💰 HisaabPlus v3.0 - PKR Edition 🇵🇰
+# 💰 HisaabPlus v1.0 
 
 **Pakistani Rupee Focused Business Management | Modern UI | Professional Grade**
 
@@ -11,7 +11,7 @@
 
 ## 📋 **Overview**
 
-HisaabPlus v3.0 PKR Edition is a **specialized business management system** designed specifically for Pakistani businesses. Built with Flutter and optimized for Pakistani Rupee (PKR) currency, it provides comprehensive tools for managing invoices, inventory, customers, vendors, and business analytics with Pakistani business practices in mind.
+HisaabPlus v1.0 PKR Edition is a **specialized business management system** designed specifically for Pakistani businesses. Built with Flutter and optimized for Pakistani Rupee (PKR) currency, it provides comprehensive tools for managing invoices, inventory, customers, vendors, and business analytics with Pakistani business practices in mind.
 
 ### 🎯 **Key Highlights**
 - 🇵🇰 **Pakistan-Focused**: Designed specifically for Pakistani businesses
@@ -42,7 +42,6 @@ HisaabPlus v3.0 PKR Edition is a **specialized business management system** desi
 
 ### 🤖 **AI Assistant**
 - **Gemini Integration**: Google's advanced AI for business guidance
-- **Offline Support**: 700+ pre-built business responses
 - **Pakistan Context**: Business advice tailored for Pakistani market
 - **Smart Fallback**: Hybrid online/offline system
 
